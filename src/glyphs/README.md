@@ -8,7 +8,7 @@ Also do not forget to update the table below, because it is reused for the indiv
 (ripped out of here).
 
 The 'Seti and Original' icons (in `original-source.otf`) is automatically generated from the glyphs in `src/svgs`.
-Do not edit and commit changes to that font directly.
+Do not edit and commit changes to that font directly. Source credits for the AI service and coding agent icons are in the [SVG source notes](../svgs/README.md#ai-service-and-coding-agent-icons).
 
 ## Icon sets
 
@@ -22,7 +22,7 @@ Do not edit and commit changes to that font directly.
 | Font Logos             | https://github.com/lukas-w/font-logos                 | 1.3.0           | unlicensed  |
 | MaterialDesign         | https://github.com/Templarian/MaterialDesign-Font     | Oct 6, 2022     | Apache 2.0  |
 | Octicons               | https://github.com/primer/octicons                    | 18.3.0          | MIT         |
-| Seti and original      | https://github.com/jesseweed/seti-ui                  | 0.8.1           | MIT         |
+| Seti and original      | https://github.com/jesseweed/seti-ui                  | 0.8.1           | MIT, Apache 2.0 |
 | Pomicons               | https://github.com/gabrielelana/pomicons              | 1.001           | OFL 1.1 RFN |
 | Powerline Extra        | https://github.com/ryanoasis/powerline-extra-symbols  | 1.200           | MIT         |
 | Powerline Symbols      | https://github.com/powerline/powerline                | 1.000 (ca 2013) | MIT         |
