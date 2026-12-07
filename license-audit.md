@@ -36,7 +36,7 @@ All files created such as `font-patcher` and any `.py` or `.sh` script/source fi
 | Font Logos                                       | Unlicensed      |
 | IEC Power Symbols                                | MIT             |
 | Material Design Icons                            | Apache 2.0      |
-| Original Source (Seti-UI and Nerd Fonts icons)   | MIT, Apache 2.0 (Aider) |
+| Original Source (Seti-UI but modified)           | MIT             |
 | Octicons                                         | MIT             |
 | Pomicons                                         | SIL OFL 1.1     |
 | Powerline Extra Symbols                          | MIT             |
