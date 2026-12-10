@@ -14,4 +14,4 @@ The simplification is also automated for every push via `optimize-original-sourc
 
 ### AI brand icons
 
-The nine AI brand SVGs at offsets 194–202 in `icons.tsv` come from Lobe Icons 1.107.0. Each `<name>_nf.svg` uses the monochrome `<name>.svg` from that release: `anthropic`, `cursor`, `deepseek`, `huggingface`, `meta`, `copilot` (Microsoft Copilot), `nvidia`, `opencode` and `qwen`. [Upstream SVGs](https://github.com/lobehub/lobe-icons/tree/979a584b5e04a0354532c3ec296092ce57d9a9c9/packages/static-svg/icons) · [MIT license](../glyphs/original-source/LICENSE-LobeHub.txt)
+The ten AI brand SVGs at offsets 194–203 in `icons.tsv` come from Lobe Icons 1.107.0. Each `<name>_nf.svg` uses the monochrome `<name>.svg` from that release: `anthropic`, `cursor`, `deepseek`, `huggingface`, `meta`, `copilot` (Microsoft Copilot), `nvidia`, `opencode`, `qwen` and `geminicli` (Gemini CLI). [Upstream SVGs](https://github.com/lobehub/lobe-icons/tree/979a584b5e04a0354532c3ec296092ce57d9a9c9/packages/static-svg/icons) · [MIT license](../glyphs/original-source/LICENSE-LobeHub.txt)
