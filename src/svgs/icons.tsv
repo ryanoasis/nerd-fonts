@@ -227,3 +227,13 @@
 191		i_custom_zsh				zsh_nf.svg
 192		i_custom_wireshark			wireshark_nf.svg
 193		i_custom_obsidian			obsidian_nf.svg
+194		i_custom_anthropic			anthropic_nf.svg
+195		i_custom_cursor				cursor_nf.svg
+196		i_custom_deepseek			deepseek_nf.svg
+197		i_custom_hugging_face			huggingface_nf.svg
+198		i_custom_meta				meta_nf.svg
+199		i_custom_microsoft_copilot		copilot_nf.svg
+200		i_custom_nvidia				nvidia_nf.svg
+201		i_custom_opencode			opencode_nf.svg
+202		i_custom_qwen				qwen_nf.svg
+203		i_custom_gemini_cli			geminicli_nf.svg

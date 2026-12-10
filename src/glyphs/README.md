@@ -8,7 +8,7 @@ Also do not forget to update the table below, because it is reused for the indiv
 (ripped out of here).
 
 The 'Seti and Original' icons (in `original-source.otf`) is automatically generated from the glyphs in `src/svgs`.
-Do not edit and commit changes to that font directly.
+Do not edit and commit changes to that font directly. Source credits for the AI brand icons are in the [SVG source notes](../svgs/README.md#ai-brand-icons).
 
 ## Icon sets
 
