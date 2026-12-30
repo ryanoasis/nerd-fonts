@@ -231,9 +231,15 @@ cmd_install() {
         nerd_install_font "${font}"
     done
     cd - >/dev/null 2>&1
-    if command fc-cache; then
+    update_font_cache
+}
+
+update_font_cache() {
+    if command -v fc-cache >/dev/null 2>&1; then
         msg_info "fontconfig: Build font information cache files"
-        [ -z "${dry_run}" ] && fc-cache
+        if [ -z "${dry_run}" ]; then
+            fc-cache || msg_warn "fc-cache failed"
+        fi
     fi
 }
 
@@ -255,10 +261,7 @@ cmd_remove() {
         msg_debug "Removing $(cd -- "${FONT_DIR}" && ls -R1 . | grep -cEv "^$|^\.:$|^\./") files"
         msg_info "Remove font folder ${FONT_DIR}"
         [ -z "${dry_run}" ] && rm -rf -- "${FONT_DIR}"
-        if command fc-cache; then
-            msg_info "fontconfig: Build font information cache files"
-            [ -z "${dry_run}" ] && fc-cache
-        fi
+        update_font_cache
     else
         msg_err "Nerd Fonts not installed at ${FONT_DIR}"
     fi
