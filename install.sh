@@ -217,7 +217,7 @@ cmd_install() {
             else
                 msg_err "Invalid choice"
             fi
-        done
+        done || return 0 # EOF before any selection: cancel like q
     else
         font_list=$*
     fi
@@ -329,7 +329,7 @@ nerd_assemble_released_archives() {
     local aid_regex="^ *\"id\":"
     local browser_regex="^ *\"browser_download_url\":"
     local name_regex="^ *\"name\":"
-    local end1_regex="^ *},$"
+    local end1_regex="^ *},?$"
     local end2_regex="^ *],$"
     local extract_id='s/[^:]*: *\([0-9a-zA-Z]*\).*/\1/'
     local extract_string='s/[^:]*[^"]*"\([^"]*\).*/\1/'
