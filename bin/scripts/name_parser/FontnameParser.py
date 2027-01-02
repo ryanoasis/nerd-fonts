@@ -263,9 +263,11 @@ class FontnameParser:
 
     def macstyle(self, style):
         """Modify a given macStyle value for current name, just bits 0 and 1 touched"""
+        # Match OS/2 style linking, including oblique faces used in place of italic.
+        selection = self.fs_selection(0)
         b = style & (~3)
-        b |= 1 if 'Bold' in self.style_token else 0
-        b |= 2 if 'Italic' in self.style_token else 0
+        b |= 1 if selection & (1 << 5) else 0  # Bold
+        b |= 2 if selection & 1 else 0  # Italic
         return b
 
     def fs_selection(self, fs):
